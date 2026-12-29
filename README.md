@@ -526,6 +526,7 @@ Benchmarks are separated into direct self-improvement evaluations, frontier-lab 
 
 ### Direct RSI & Self-Improvement Evaluations
 
+- [Aspire: Can Models Self-Evolve from Vague Goals?](https://arxiv.org/abs/2608.31111) - Introduces a benchmark for vague-goal-driven self-evolution where an agent receives only a natural-language capability goal while downstream evaluation tasks remain hidden, and must choose its own data and update methods to improve. (arXiv 2026)
 - [Auditing the Product, Not the Recursion: The Evaluation Evidence Behind Recursive Self-Improvement Claims](https://arxiv.org/abs/2610.27610) - Codes 114 studies and finds that among 90 self-identified RSI studies, only 22% audit two or more full-loop reruns and only 4 of 26 claiming improved procedures use matched starting artifacts and budgets. (arXiv 2026)
 - [Can a Discovery Improve the Next Improver?](https://arxiv.org/abs/2612.40618) - Finds that two teaching rules pass the same 44 of 48 synthetic trials while the full rule beats the restricted rule on final student scores in only 23 trials. (arXiv 2026)
 - [CoEvoBench: Can LLMs Drive Recursive Co-Evolution of Agentic Systems?](https://arxiv.org/abs/2611.27116) - Gives a research agent 24 hours to revise a target agent’s harness or train its model, then evaluates the selected model and harness together on held-out tasks. (arXiv 2026)
